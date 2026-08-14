@@ -1,3 +1,22 @@
+## Overview
+
+This project implements an **object-based distributed system in Java** using **Java RMI (Remote Method Invocation)**.
+
+The system follows a **client–proxy–server architecture**, where clients send requests to remote servers through a proxy. The proxy is responsible for discovering available servers and distributing requests between them based on their current workload.
+
+The project demonstrates important distributed-system concepts such as:
+
+- Java RMI and remote communication
+- Client–server architecture
+- Proxy-based server selection
+- Load balancing
+- Server zones
+- Client-side and server-side caching
+- Cache replacement strategies
+- Performance testing and comparison
+
+Different system configurations are tested to study how caching and request distribution affect response time and overall performance.
+
 # User Guide
 
 ## Plots
